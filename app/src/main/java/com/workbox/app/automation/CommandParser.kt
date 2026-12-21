@@ -31,7 +31,7 @@ object CommandParser {
             .flatMap { it.split(';') }
             .map { it.trim() }
             .filter { it.isNotEmpty() }
-            .map(::parseOne)
+            .flatMap(::parseOne)
 
     private val OPEN = Regex("^(open|launch|start)\\s+(the\\s+)?(.+?)(\\s+app)?$")
     private val CLICK = Regex("^(click|tap)(\\s+on)?\\s+(.+)$")
