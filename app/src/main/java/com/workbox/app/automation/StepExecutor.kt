@@ -169,7 +169,7 @@ class StepExecutor(private val service: AccessibilityService) {
         }
         val field = service.rootInActiveWindow?.let { findEditable(it) }
             ?: return Outcome.failed("no text field is focused")
-        return if (field.performAction(AccessibilityNodeInfo.ACTION_IME_ENTER)) {
+        return if (field.performAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_IME_ENTER.id)) {
             Outcome.ok("pressed enter")
         } else {
             Outcome.failed("this text field has no enter action")
@@ -223,7 +223,7 @@ class StepExecutor(private val service: AccessibilityService) {
         return suspendCoroutine { continuation ->
             val dispatched = service.dispatchGesture(
                 gesture,
-                object : GestureDescription.GestureResultCallback() {
+                object : AccessibilityService.GestureResultCallback() {
                     override fun onCompleted(gestureDescription: GestureDescription?) {
                         continuation.resume(true)
                     }
