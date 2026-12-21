@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Compose draws the real UI; this is just the window background at startup. -->
+    <style name="Theme.WorkBox" parent="android:Theme.Material.Light.NoActionBar" />
+</resources>

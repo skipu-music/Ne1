@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">WorkBox</string>
+    <string name="service_label">WorkBox task automation</string>
+    <string name="service_summary">Runs tasks you type in the Work box</string>
+    <string name="service_description">Lets WorkBox tap, scroll and type on your behalf, but only while a task from its Work box is running. Nothing is collected or sent anywhere.</string>
+</resources>
